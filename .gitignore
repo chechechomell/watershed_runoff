@@ -1,10 +1,8 @@
-# IDE and build files
 .vscode/
 .idea/
 *.class
+*.jar
 bin/
 target/
-
-# OS files
 .DS_Store
 Thumbs.db
