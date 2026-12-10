@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Watershed Runoff Management System using MySQL and Java
 
 A console-based Java application backed by a MySQL database that helps manage small watersheds (catchments) and estimate how much stormwater runoff they produce during rainfall events. It then labels each result with a flood risk level.
